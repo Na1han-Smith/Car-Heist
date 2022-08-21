@@ -5,14 +5,19 @@ public class Timer : MonoBehaviour
 {
     public float TimeLeft = 5.0f;
     public Text timerUI;
+
     private void Start()
     {
         Countdowntimer();
     }
 
+    void Update()
+    {
+        
+    }
     void Countdowntimer()
     {
-        if(TimeLeft > 0)
+        if (TimeLeft > 0)
         {
 
             timerUI.text = ("Timer :" + TimeLeft);
@@ -23,11 +28,6 @@ public class Timer : MonoBehaviour
         {
             timerUI.text = ("Game over!");
         }
-    }
-
-    void Update()
-    {
-        
     }
 
 }
