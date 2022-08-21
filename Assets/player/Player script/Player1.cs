@@ -11,6 +11,11 @@ public class Player1 : MonoBehaviour
     Vector2 movement;
     private float searches;
     public bool key;
+    public AudioSource find;
+    public AudioSource search;
+    public AudioSource next;
+    public GameObject door;
+
 
     // Update is called once per frame
     void Update()
@@ -31,12 +36,14 @@ public class Player1 : MonoBehaviour
     {   // conditions for player finding keys
         if (collision.gameObject.tag == "searchable")  // player interacts with searchable object and press space
         {
+            search.Play();
             searches += 1;  // update player searches
             if (searches == 10 & key == false)  // outside door key condition
             {
                 // backdoor key is found
                 key = true;
-                Debug.Log("___________ Key Found ___________");
+                Debug.Log("______________________ Key Found ______________________");
+                find.Play();
             }
 
             else
@@ -48,10 +55,12 @@ public class Player1 : MonoBehaviour
         if (collision.gameObject.tag == "Backdoor" & key == true)  // player interacts with door
         {
             SceneManager.LoadScene("Inside");
+            next.Play();
         }
         if (collision.gameObject.tag == "garage" & key == true)  // player interacts with door
         {
-            Destroy(collision.gameObject);
+            Destroy(door);
+            next.Play();
         }
         if (collision.gameObject.name == "car")  // player interacts with door
         {
