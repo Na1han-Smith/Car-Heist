@@ -15,6 +15,8 @@ public class Player1 : MonoBehaviour
     public AudioSource search;
     public AudioSource next;
     public GameObject door;
+    public GameObject messageOutdoors;
+    public GameObject messageIndoors;
 
 
     // Update is called once per frame
@@ -37,6 +39,8 @@ public class Player1 : MonoBehaviour
         if (collision.gameObject.tag == "searchable")  // player interacts with searchable object and press space
         {
             search.Play();
+            Destroy(messageOutdoors);
+            Destroy(messageIndoors);
             searches += 1;  // update player searches
             if (searches == 10 & key == false)  // outside door key condition
             {
