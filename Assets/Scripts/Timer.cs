@@ -1,6 +1,6 @@
 using UnityEngine;
 using UnityEngine.UI;
-
+using UnityEngine.SceneManagement;
 public class Timer : MonoBehaviour
 {
     public float TimeLeft = 5.0f;
@@ -27,6 +27,7 @@ public class Timer : MonoBehaviour
         else
         {
             timerUI.text = ("Game over!");
+            SceneManager.LoadScene("Gameover"); 
         }
     }
 

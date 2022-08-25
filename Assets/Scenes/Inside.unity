@@ -3299,7 +3299,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 41fed6b67de2c6940a3e55dd7aa78515, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  TimeLeft: 5
+  TimeLeft: 50
   timerUI: {fileID: 1366383513}
 --- !u!50 &1860468766
 Rigidbody2D:
