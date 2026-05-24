@@ -1,7 +1,7 @@
 # Car Heist
 
 A 2D bird's-eye-view stealth/search game built in **Unity** using **C#**.
-
+![alt text](image.png)
 ## About the Game
 
 **Car Heist** is a timed 2D game where the player must search for keys, unlock the garage, and steal the car before the timer runs out.
